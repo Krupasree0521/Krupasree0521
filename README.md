@@ -1,5 +1,5 @@
 # 💫 About Me:
- B.TECH Computer science and engineering graduate by 2027<br>I am a highly motivated and detail-oriented Computer Science Engineering student with a strong foundation in software development, cloud computing, and web technologies. <br>Passionate about building impactful digital solutions.<br>skilled in SQL, EXCEL HTML CSS C JAVA DART MONGODB JAVASCRIPT.<br>currently building real-world projects<br>always learning exploring and growing in the feild data and techonology<br><br>
+ B.Tech Computer Science and Engineering graduate by 2027<br>I am a highly motivated and detail-oriented Computer Science Engineering student with a strong foundation in software development, cloud computing, and web technologies. <br>Passionate about building impactful digital solutions.<br>Skilled in SQL,HTML,CSS,C,JAVA,DART,MONGODB,JAVASCRIPT.<br>Currently building real-world projects<br>Always learning exploring and growing in the feild data and techonology<br><br>
 
 
 # 💻 Tech Stack:
